@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sadman — Machine Learning Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --text: #1A1A1A;
+    --bg: #FAFAF9;
+    --accent: #2F6E6A;
+    --secondary: #6B7280;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'IBM Plex Sans', -apple-system, sans-serif;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+  }
+  .wrap {
+    max-width: 560px;
+    text-align: center;
+  }
+  h1 {
+    font-size: clamp(32px, 8vw, 48px);
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    letter-spacing: -0.01em;
+  }
+  .underline {
+    width: 64px;
+    height: 5px;
+    background: var(--accent);
+    margin: 0 auto 22px auto;
+    border-radius: 2px;
+  }
+  p.claim {
+    font-size: clamp(16px, 3vw, 19px);
+    font-weight: 400;
+    color: var(--text);
+    line-height: 1.5;
+    margin: 0 0 28px 0;
+  }
+  p.note {
+    font-size: 14px;
+    color: var(--secondary);
+    margin: 0;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Sadman</h1>
+    <div class="underline"></div>
+    <p class="claim">I adapt vision models for the messy, real-world data everyone else avoids.</p>
+    <p class="note">Portfolio in progress — <a href="mailto:you@example.com">email me</a> in the meantime.</p>
+  </div>
+</body>
+</html>
